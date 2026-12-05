@@ -1,0 +1,172 @@
+{
+  "openers": [
+    {
+      "id": "base",
+      "question": "Where would you love to base yourself?",
+      "icon": "\u2316",
+      "options": [
+        "Robertson",
+        "Montagu",
+        "Bonnievale",
+        "McGregor",
+        "Ashton",
+        "Help me choose"
+      ]
+    },
+    {
+      "id": "timing",
+      "question": "When are you thinking of visiting?",
+      "icon": "\u2600",
+      "options": [
+        "Summer (December\u2013February)",
+        "Autumn (March\u2013May)",
+        "Winter (June\u2013August)",
+        "Spring (September\u2013November)",
+        "Not sure yet"
+      ]
+    },
+    {
+      "id": "party",
+      "question": "Who is coming along?",
+      "icon": "\u263a",
+      "options": [
+        "Solo explorer",
+        "Couple",
+        "Friends (all 18+)",
+        "Family with under-18s",
+        "Celebration or work group"
+      ]
+    },
+    {
+      "id": "stay",
+      "question": "Have you found your place to stay?",
+      "icon": "\u2302",
+      "options": [
+        "Already arranged",
+        "Help me find a guesthouse",
+        "Prefer self-catering",
+        "Looking for a special stay",
+        "Day visit only"
+      ]
+    },
+    {
+      "id": "interest",
+      "question": "What would make your trip unforgettable?",
+      "icon": "\u2726",
+      "options": [
+        "Discovering wine",
+        "Food and pairings",
+        "Nature and birdlife",
+        "Village life and slow exploring",
+        "A little of everything"
+      ]
+    },
+    {
+      "id": "wine",
+      "question": "How does your group feel about wine?",
+      "icon": "\u2667",
+      "options": [
+        "Curious beginners (18+)",
+        "Wine enthusiasts (18+)",
+        "Some drink, some do not",
+        "We prefer alcohol-free",
+        "I am under 18"
+      ]
+    },
+    {
+      "id": "pace",
+      "question": "What is your ideal holiday rhythm?",
+      "icon": "\u25f7",
+      "options": [
+        "Relaxed \u2014 leave room to linger",
+        "Balanced \u2014 one main experience daily",
+        "Make it special \u2014 private or tailored"
+      ]
+    },
+    {
+      "id": "budget",
+      "question": "Any budget preference for your main day out?",
+      "icon": "\u25c8",
+      "options": [
+        "Value-conscious",
+        "Comfortable",
+        "Premium or private",
+        "Optional ZAR guide: under R900 per adult",
+        "Optional ZAR guide: R900\u2013R1500 per adult",
+        "Rather discuss it"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "room",
+      "when": "stay != Already arranged AND stay != Day visit only",
+      "question": "What matters most in your stay?",
+      "options": [
+        "Walkable village base",
+        "Peaceful setting",
+        "Space to cook and gather",
+        "Extra comfort"
+      ]
+    },
+    {
+      "id": "activity",
+      "when": "always",
+      "question": "Which extra would you most enjoy?",
+      "options": [
+        "Scenic river experience",
+        "Birdlife and gentle nature time",
+        "Food and local flavours",
+        "An unhurried village wander"
+      ]
+    },
+    {
+      "id": "taste",
+      "when": "wine in adult beginner/enthusiast/mixed AND party != family AND wine != under18",
+      "question": "What would you like to explore? (Adults 18+ only)",
+      "options": [
+        "A broad introduction",
+        "Cap Classique and bubbles",
+        "Food and wine pairings",
+        "Blend and bottle my own wine"
+      ]
+    },
+    {
+      "id": "needs",
+      "when": "always",
+      "question": "Anything we should plan around? No private medical details needed.",
+      "options": [
+        "No particular requirements",
+        "Prefer minimal walking",
+        "Need to discuss step-free access",
+        "Need to discuss food requirements"
+      ]
+    },
+    {
+      "id": "transport",
+      "when": "always",
+      "question": "How will you get around between your base and activities?",
+      "options": [
+        "Own transport with a sober driver",
+        "Need help arranging transfers",
+        "Not sure yet"
+      ]
+    },
+    {
+      "id": "group",
+      "when": "party == Celebration or work group",
+      "question": "What kind of gathering are you planning?",
+      "options": [
+        "Birthday or anniversary",
+        "Friends reunion",
+        "Work or incentive outing",
+        "Another celebration"
+      ]
+    }
+  ],
+  "itinerary_days": {
+    "min": 1,
+    "max": 7,
+    "longer": "For longer stays, ask us for a custom extension."
+  }
+}
