@@ -29,9 +29,13 @@ python3 -m unittest discover -s tools/click-tracker/tests      # Python 3.9+, st
 
 Wix (Studio and Classic editors) with Velo (page code, `wix-data`), the Wix Data REST API, Python 3 (standard library), plain JavaScript (Node's built-in test runner).
 
-## Built with
+## Built with Grok
 
-Built and maintained by [Jason Lurie](https://github.com/jasonblurie) with a team of Grok Bots in Montagu / Robertson, South Africa. Each bot has one job: for example, one looks after the website and another asks for the weekly "what is working?" number. Nothing is published or sent without the owner's approval.
+- **Grok Bot agents** wrote and maintain the code, tests and docs in this repo for [Jason Lurie](https://github.com/jasonblurie): the Book-click tracker and its weekly count, and the planner quiz engine.
+- **Grok Bot agents also run the company day to day**, each with one job: one looks after the website, another asks for the weekly "what is working?" number (the click tracker's output), others handle guest email and quotes. That work happens outside this repo.
+- The code here makes no calls to the Grok API; it is plain Velo, Python and JavaScript. The Grok part is the team that builds and runs it. Nothing is published or sent without the owner's approval.
+
+Based in Montagu / Robertson, South Africa.
 
 ## Licence
 
